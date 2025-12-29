@@ -1,2 +1,2 @@
-# A-a-do-Marujoo
+# Acaí-do-Marujoo
 Melhor açaí de Manaus 
